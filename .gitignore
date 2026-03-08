@@ -1,0 +1,23 @@
+# Terraform 
+.terraform/ 
+*.tfstate 
+*.tfstate.* 
+terraform.tfvars 
+.terraform.lock.hcl 
+ 
+# IDE 
+.vscode/ 
+.idea/ 
+*.swp 
+ 
+# OS 
+.DS_Store 
+Thumbs.db 
+ 
+# AWS Credentials 
+*.pem 
+*.csv 
+aws_credentials.txt 
+ 
+# Sensitive files 
+DASHBOARD_URLS.txt
